@@ -32,7 +32,7 @@
 //     but a very flat race day could still starve the bot of entries — that is
 //     the main known risk (see BUILD_REPORT.md).
 
-import { BPS, runBars, type BarsState, type Batch, type BuyInput, type SellInput } from './vendor/makefun-bars.ts';
+import { runBars, type BarsState, type Batch, type BuyInput, type SellInput } from './vendor/makefun-bars.ts';
 
 const SYMBOL = 'CBBTC';
 const FAST_BARS = 40;
